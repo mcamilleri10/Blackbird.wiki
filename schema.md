@@ -5,7 +5,6 @@
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
-| `nickname`        | string    | not null                  |
 | `first_name`      | string    | not null                  |
 | `last_name`       | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |
@@ -24,16 +23,11 @@
 |----------------|-----------|---------------------------|
 | `id`           | integer   | not null, primary key     |
 | `name`         | string    | not null, indexed, unique |
-| `ticker`       | string    | not null, indexed, unique |
-| `about`        | text      | not null                  |
-| `ceo`          | string    | not null                  |
-| `employees`    | integer   | not null                  |
-| `headquarters` | string    | not null                  |
-| `founded`      | integer   | not null                  |
+| `symbol`       | string    | not null, indexed, unique |
 | `created_at`   | datetime  | not null                  |
 | `updated_at`   | datetime  | not null                  |
 * index on `name, unique: true`
-* index on `ticker, unique: true`
+* index on `symbol, unique: true`
 
 ## `watchlist_joins`
 | column name  | data type | details                        |
