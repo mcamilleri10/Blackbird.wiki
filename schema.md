@@ -11,11 +11,8 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `phone_number`    | string    | not null, unique          |
-| `address`         | string    | not null                  |
-| `city`            | string    | not null                  |
-| `state`           | string    | not null                  |
-| `zip_code`        | integer   | not null                  |
+| `available_funds` | integer   | not null                  |
+| `account_value`   | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 * index on `username, unique: true`
