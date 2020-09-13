@@ -1,6 +1,6 @@
-Welcome to the Robynhode wiki!
+Welcome to the Blackbird wiki!
 
 # Robynhode Design Documents
 
-* [MVP List](https://github.com/troubadour10/Robynhode/wiki/MVP-list)
-* [Schema](https://github.com/troubadour10/Robynhode/wiki/schema)
+* [MVP List](https://github.com/troubadour10/Blackbird/wiki/MVP-list)
+* [Schema](https://github.com/troubadour10/Blackbird/wiki/schema)
