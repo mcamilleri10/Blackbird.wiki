@@ -1,4 +1,4 @@
-Robynhode, a Robinhood clone, is a stock trading application that allows users to research, search for, and buy & sell shares & options.
+Blackbird, a Robinhood clone, is a stock trading application that allows users to research, search for, and buy & sell shares.
 
 **1. Hosting on Heroku (09/21/2020)**
 
