@@ -46,8 +46,21 @@
 | `id`               | integer   | not null, primary key          |
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `company_id`       | integer   | not null, indexed, foreign key |
+| `transaction_id`   | integer   | not null, indexed, foreign key |
 | `num_shares_owned` | integer   | not null                       |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * `user_id` references `users`
 * `company_id` references `companies`
+* `transaction_id` references `transactions`
+
+## `transactions`
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `buy_price`        | integer   |                                |
+| `buy_timestamp`    | datetime  |                                |
+| `sell_price`       | integer   |                                |
+| `sell_timestamp`   | datetime  |                                |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
