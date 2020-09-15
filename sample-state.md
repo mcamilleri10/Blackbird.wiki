@@ -73,6 +73,7 @@
   }
   errors: {
     login: ["Incorrect username or password"],
+    signup: ["A user with this email already exists"],
     stockSearch: ["Unknown symbol provided"],
     stockBuy: ["Rejected: Insufficient funds"]
   }
