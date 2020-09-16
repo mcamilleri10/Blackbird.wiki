@@ -6,3 +6,4 @@ Welcome to the Blackbird wiki!
 * [Schema](https://github.com/troubadour10/Blackbird/wiki/schema)
 * [Sample State](https://github.com/troubadour10/Blackbird/wiki/sample-state)
 * [Backend Routes](https://github.com/troubadour10/Blackbird/wiki/backend-routes)
+* [Frontend Routes](https://github.com/troubadour10/Blackbird/wiki/frontend-routes)
