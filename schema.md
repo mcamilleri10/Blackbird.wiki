@@ -38,7 +38,7 @@
 | `updated_at` | datetime  | not null                       |
 * `user_id` references `users`
 
-## `watchlists_companies_joins`
+## `watchlist_companies`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -48,6 +48,7 @@
 | `updated_at`  | datetime  | not null                       |
 * `watchlist_id` references `watchlists`
 * `company_id` references `companies`
+* index on `[watchlist_id, company_id], unique: true`
 
 ## `shares_owned`
 | column name        | data type | details                        |
@@ -60,3 +61,4 @@
 | `updated_at`       | datetime  | not null                       |
 * `user_id` references `users`
 * `company_id` references `companies`
+* index on `[user_id, company_id], unique: true`
