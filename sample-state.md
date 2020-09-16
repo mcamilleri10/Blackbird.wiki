@@ -25,6 +25,20 @@
         companySharesOwned: []
       }
     }
+    shares: {
+      1: {
+        id: 1,
+        userId: 1,
+        companyId: 1,
+        numSharesOwned: 12
+      }
+      2: {
+        id: 2,
+        userId: 1,
+        companyId: 6,
+        numSharesOwned: 3
+      }
+    }
     companies: {
       1: {
         id: 1,
