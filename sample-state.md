@@ -9,7 +9,6 @@
         lastName: "Kuti",
         email: "felakuti@gmail.com",
         availableFunds: 200.00,
-        accountValue: 1374.23,
         watchlistIds: [1, 2],
         companySharesOwned: [4, 5, 9, 10, 22]
       }
@@ -20,7 +19,6 @@
         lastName: "Prine",
         email: "johnprine@gmail.com",
         availableFunds: 500.00,
-        accountValue: 500.00,
         watchlistIds: [3],
         companySharesOwned: []
       }
