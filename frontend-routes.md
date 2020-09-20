@@ -13,19 +13,20 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/users/:userId`
-  * `NavBar`
-  * `PortfolioComponent`
-  * `PortfolioSideBarComponent`
-    * `ShareIndex`
-    * `WatchlistForm`
+* `/auth`
+    * `NavBar`
+      * `Search`
+        * `SearchResults`
+  * `/auth/users/:userId`
+    * `PortfolioComponent`
+    * `PortfolioSideBarComponent`
+      * `ShareIndex`
+      * `WatchlistForm`
+      * `WatchlistIndex`
+    * `NewsIndex`
+  * `/auth/companies/:companyId`
+    * `CompanyComponent`
+    * `ShareForm`
+  * `/auth/watchlists/:watchlistId`
+    * `WatchlistComponent`
     * `WatchlistIndex`
-  * `NewsIndex`
-* `/companies/:companyId`
-  * `NavBar`
-  * `CompanyComponent`
-  * `ShareForm`
-* `/watchlists/:watchlistId`
-  * `NavBar`
-  * `WatchlistComponent`
-  * `WatchlistIndex`
