@@ -57,6 +57,7 @@
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `company_id`       | integer   | not null, indexed, foreign key |
 | `num_shares_owned` | integer   | not null                       |
+| `total_cost`       | integer   | not null                       |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * `user_id` references `users`
