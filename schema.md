@@ -50,7 +50,7 @@
 * `company_id` references `companies`
 * index on `[watchlist_id, company_id], unique: true`
 
-## `shares_owned`
+## `shares`
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
