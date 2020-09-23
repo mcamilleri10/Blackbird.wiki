@@ -18,12 +18,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
       * `Search`
         * `SearchResults`
   * `/auth/users/:userId`
-    * `PortfolioComponent`
-    * `PortfolioSideBarComponent`
+    * `DashboardComponent`
+    * `DashboardSideBarComponent`
       * `ShareIndex`
       * `WatchlistForm`
       * `WatchlistIndex`
-    * `NewsIndex`
+    * `NewsIndex` - bonus
   * `/auth/companies/:companyId`
     * `CompanyComponent`
     * `ShareForm`
