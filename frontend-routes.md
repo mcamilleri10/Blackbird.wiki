@@ -24,7 +24,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
       * `WatchlistForm`
       * `WatchlistIndex`
     * `NewsIndex` - bonus
-  * `/auth/companies/:companyId`
+  * `/auth/companies/:companySymbol`
     * `CompanyComponent`
     * `ShareForm`
   * `/auth/watchlists/:watchlistId`
