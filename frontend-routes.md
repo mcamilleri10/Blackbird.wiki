@@ -19,7 +19,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
         * `SearchResults`
   * `/auth/users/:userId`
     * `DashboardComponent`
-    * `DashboardSideBarComponent`
+    * `DashboardSidebarComponent`
       * `ShareIndex`
       * `WatchlistForm`
       * `WatchlistIndex`
