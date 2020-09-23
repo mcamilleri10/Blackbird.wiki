@@ -19,6 +19,7 @@
 
 ### `companies`
 * `GET /api/companies/:id` - returns a companies' asset/detail page
+* `POST /api/companies` - add company to database
 
 ### `watchlists`
 * `GET /api/watchlists/:id` - returns a watchlist
