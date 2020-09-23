@@ -38,7 +38,7 @@
       }
     }
     companies: {
-      1: {
+      AAPL: {
         id: 1,
         name: "Apple",
         symbol: "AAPL",
