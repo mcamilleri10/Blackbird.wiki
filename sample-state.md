@@ -96,13 +96,13 @@
         id: 1,
         name: 'Really Cool Watchlist',
         userId: 1,
-        companyIds: [1, 3, 8, 11, 19, 22, 23, 24, 31]
+        companyIds: ['TTD', 'SNE', 'MSFT', 'AMZN']
       }
       2: {
         id: 2,
         name: 'Another Really Cool Watchlist',
         userId: 1,
-        companyIds: [4, 5, 7]
+        companyIds: ['AAPL', 'TSLA', 'PTON']
       }
     }
   }
