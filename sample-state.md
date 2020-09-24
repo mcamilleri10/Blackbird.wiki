@@ -39,7 +39,6 @@
     }
     companies: {
       AAPL: {
-        id: 1,
         name: "Apple",
         symbol: "AAPL",
         delayedPrice: 143.08,
