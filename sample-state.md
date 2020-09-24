@@ -27,14 +27,14 @@
       1: {
         id: 1,
         userId: 1,
-        companyId: 1,
+        companyId: 'AAPL',
         numSharesOwned: 12,
         totalCost: 1875
       }
       2: {
         id: 2,
         userId: 1,
-        companyId: 6,
+        companyId: 'TSLA',
         numSharesOwned: 3,
         totalCost: 429
       }
