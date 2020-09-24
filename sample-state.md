@@ -28,13 +28,15 @@
         id: 1,
         userId: 1,
         companyId: 1,
-        numSharesOwned: 12
+        numSharesOwned: 12,
+        totalCost: 1875
       }
       2: {
         id: 2,
         userId: 1,
         companyId: 6,
-        numSharesOwned: 3
+        numSharesOwned: 3,
+        totalCost: 429
       }
     }
     companies: {
