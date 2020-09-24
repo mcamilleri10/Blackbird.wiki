@@ -94,11 +94,13 @@
     watchlists: {
       1: {
         id: 1,
+        name: 'Really Cool Watchlist',
         userId: 1,
         companyIds: [1, 3, 8, 11, 19, 22, 23, 24, 31]
       }
       2: {
         id: 2,
+        name: 'Another Really Cool Watchlist',
         userId: 1,
         companyIds: [4, 5, 7]
       }
