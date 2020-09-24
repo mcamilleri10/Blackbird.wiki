@@ -10,7 +10,7 @@
         email: "felakuti@gmail.com",
         availableFunds: 200.00,
         watchlistIds: [1, 2],
-        companySharesOwned: [4, 5, 9, 10, 22]
+        sharesOwned: [4, 5, 9, 10, 22]
       }
       2: {
         id: 2,
