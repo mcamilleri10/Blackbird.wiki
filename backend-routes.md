@@ -13,6 +13,7 @@
 * `GET /api/users/:id` - returns a users' dashboard/portfolio
 
 ### `shares`
+* `GET /api/shares/:id` - fetch shares owned
 * `POST /api/companies/:id/shares` - buy shares (if no shares are owned from that company)
 * `PATCH /api/shares/:id` - buy/sell some shares from a company
 * `DELETE /api/shares/:id` - sell all shares from a company
