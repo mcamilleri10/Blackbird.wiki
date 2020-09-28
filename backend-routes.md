@@ -11,6 +11,7 @@
 ### `users`
 * `POST /api/users` - sign up
 * `GET /api/users/:id` - returns a users' dashboard/portfolio
+* `PATCH /api/user/:id` - update user (update available_funds)
 
 ### `shares`
 * `GET /api/shares/:id` - fetch shares owned
